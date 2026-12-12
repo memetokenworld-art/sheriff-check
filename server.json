@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "xyz.sheriffscan/sheriff",
+  "title": "Sheriff Check",
+  "description": "Token risk scanner for Robinhood Chain: sell test, taxes, owner powers, snipers, fake stock tokens, Pons launches.",
+  "version": "1.5.2",
+  "websiteUrl": "https://sheriffscan.xyz",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://api.sheriffscan.xyz/mcp" }
+  ]
+}
